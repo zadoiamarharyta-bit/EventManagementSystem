@@ -361,3 +361,11 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Standard Visual Studio excludes
+.vs/
+bin/
+obj/
+*.user
+
+# MAUI specific (optional mostly handled by bin/obj, but just in case)
+Client/ClientApp/android/
